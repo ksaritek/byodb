@@ -1,0 +1,29 @@
+[package]
+name = "byodb"
+version = "0.1.0"
+edition = "2024"
+description = "Build Your Own Database from scratch in Rust"
+rust-version = "1.93.0"
+license = "MIT"
+authors = ["koray sariteke <koraysariteke@gmail.com>"]
+
+[dependencies]
+byteorder = "1.5"
+thiserror = "2"
+memmap2 = "0.9"
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+unsafe_code = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+nursery = { level = "warn", priority = -1 }
+# Allow these in pedantic
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"

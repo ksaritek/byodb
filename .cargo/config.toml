@@ -1,0 +1,6 @@
+[alias]
+t = "test"
+c = "check"
+b = "build"
+r = "run"
+cl = "clippy --all-targets --all-features -- -D warnings"
